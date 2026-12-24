@@ -1,0 +1,11 @@
+{
+  "schema_version": 2,
+  "mode": "simulation",
+  "scan_interrupted": false,
+  "scan_error": "example timeout",
+  "modules": [
+    {"address":"01","status":"ok"},
+    {"address":"17","status":"exchange_error"},
+    {"address":"53","status":"skipped_after_error"}
+  ]
+}

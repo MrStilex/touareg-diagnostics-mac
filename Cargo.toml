@@ -1,0 +1,6 @@
+[workspace]
+members = ["report-viewer", "vcds-plot"]
+resolver = "3"
+
+[profile.release]
+strip = true
