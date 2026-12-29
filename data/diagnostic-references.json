@@ -1,0 +1,1342 @@
+{
+  "schema_version": 1,
+  "rules": [
+    {
+      "id": "oil_pressure_idle",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Давление масла на холостом ходу",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 0.8,
+      "conditions": "Нормальный уровень масла, температура масла около 80 °C, измерение манометром на месте F22, устойчивый холостой ход.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 189–190"
+    },
+    {
+      "id": "oil_pressure_2000",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Давление масла при 2000 об/мин",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 1.5,
+      "conditions": "Нормальный уровень масла, температура масла около 80 °C, измерение манометром на месте F22, 2000 об/мин.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 189–190"
+    },
+    {
+      "id": "compression_wear_limit",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Компрессия, предел износа",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 21,
+      "conditions": "Температура масла около 80 °C, АКБ от 12,5 В, компрессометр через отверстие свечи, прокрутка до стабилизации показания.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99"
+    },
+    {
+      "id": "compression_spread",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Разница компрессии между цилиндрами",
+      "unit": "bar",
+      "kind": "maximum",
+      "max": 5,
+      "conditions": "Все цилиндры измерены одинаково по процедуре проверки компрессии VW.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99"
+    },
+    {
+      "id": "camshaft_phase",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Адаптация фаз распредвала относительно коленвала",
+      "unit": "deg",
+      "kind": "observation",
+      "conditions": "Если ЭБУ предоставляет параметр, сохранять банк, версию ЭБУ и режим замера. Для сравнения использовать устойчивый прогретый холостой ход.",
+      "source": "Наличие параметра описано владельцами CRCA; заводской числовой порог не подтверждён."
+    },
+    {
+      "id": "compression_new",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Компрессия нового двигателя",
+      "unit": "bar",
+      "kind": "range",
+      "conditions": "Температура масла около 80 °C, АКБ от 12,5 В, компрессометр через отверстие свечи, прокрутка до стабилизации показания. Только для нового двигателя.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99",
+      "min": 28,
+      "max": 33
+    },
+    {
+      "id": "cooling_seal",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Опрессовка охлаждения",
+      "unit": "bar",
+      "kind": "observation",
+      "conditions": "Подать около 1,0 бар по процедуре VW и проверить, удерживается ли давление.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 198–199"
+    },
+    {
+      "id": "coolant_cap",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Клапан крышки бачка",
+      "unit": "bar",
+      "kind": "range",
+      "conditions": "Давление открытия при отдельной проверке крышки.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 199",
+      "min": 1.4,
+      "max": 1.6
+    },
+    {
+      "id": "boost_test_pressure",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Давление при опрессовке впуска",
+      "unit": "bar",
+      "kind": "maximum",
+      "conditions": "Стендовая опрессовка. Максимальное подаваемое давление, не рабочий наддув.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 264–266",
+      "max": 0.5
+    },
+    {
+      "id": "injector_return_ratio",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Отношение обратки форсунки к минимальному замеру",
+      "unit": "ratio",
+      "kind": "maximum",
+      "conditions": "Все шесть форсунок в одинаковых условиях на холостом ходу. Минимальный замер больше нуля.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 281–284",
+      "max": 3
+    },
+    {
+      "id": "injector_return_cranking",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Обратка при прокрутке",
+      "unit": "ml",
+      "kind": "observation",
+      "conditions": "Отдельная процедура VW при незапуске. Ориентир около 0 мл.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 281–284"
+    },
+    {
+      "id": "rail_design_max",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Рампа Common Rail",
+      "unit": "bar",
+      "kind": "observation",
+      "conditions": "Конструкционный максимум 2000 бар, не порог запуска или холостого хода.",
+      "source": "VW SSP 495, стр. 31–32",
+      "channels": [
+        "F423"
+      ]
+    },
+    {
+      "id": "piezo_return_pressure",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Давление в обратке пьезофорсунок",
+      "unit": "bar",
+      "kind": "observation",
+      "conditions": "Конструктивный диапазон 3,5–10 бар на линии обратки форсунок.",
+      "source": "VW SSP 495, стр. 26"
+    },
+    {
+      "id": "scanner_6",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Холодные температуры",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "После ночной стоянки, зажигание включено, до запуска ОЖ, воздух во впуске и наружный воздух должны быть сопоставимы с температурой места стоянки. Учитывать расположение датчиков. VW526: F405, F40F, F446",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": [
+        "F405",
+        "F40F",
+        "F446"
+      ]
+    },
+    {
+      "id": "scanner_7",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Температура охлаждения",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "Лог с холодного запуска до равномерного движения. Записывать G62, по возможности G83 и заданную температуру Смотреть динамику, ранний прогрев выхода радиатора и падение при постоянной нагрузке. Около 90 °C — ориентир, у CRCA раздельные контуры и управляемый термостат. VW526 F405",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": [
+        "F405"
+      ]
+    },
+    {
+      "id": "scanner_8",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Температура и уровень масла",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "Температура в ходе поездки, уровень по штатной процедуре на ровной площадке Для проверки давления ориентир температуры около 80 °C. Следить за изменением уровня между одинаковыми замерами, особенно после попадания антифриза в масло. VW526 F45C",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": [
+        "F45C"
+      ]
+    },
+    {
+      "id": "scanner_9",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Обороты холостого хода",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "Прогрет, P/N, кондиционер и большие потребители выключены, вне регенерации Стабильность и сравнение с заданием ЭБУ, если оно доступно. VW526 F40C",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": [
+        "F40C"
+      ]
+    },
+    {
+      "id": "scanner_10",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Напряжение ЭБУ",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "До пуска, минимум при прокрутке, после пуска и при включении нагрузки Сравнить с мультиметром на АКБ и проверить повторяемость. Умное управление зарядом и работа накала меняют показания. VW526 F442",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": [
+        "F442"
+      ]
+    },
+    {
+      "id": "scanner_11",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Рампа при запуске и ХХ",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "Отдельный лог прокрутки и 30–60 с стабильного прогретого ХХ Факт должен нарастать при пуске и следовать заданию после пуска. Российский профильный сервис приводит примерно 250–280 бар на ХХ как практический ориентир. Заводской порог пуска конкретного ПО не подтверждён. VW526 F423 в кПа, 100 кПа = 1 бар",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": [
+        "F423"
+      ]
+    },
+    {
+      "id": "scanner_12",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Рампа под нагрузкой, N276/N290",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "Прогретый мотор, синхронный лог задания, факта, оборотов и нагрузки Смотреть устойчивый недобор и провалы. Управление клапанами полезно для контекста, универсальный процент отсутствует",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": []
+    },
+    {
+      "id": "scanner_13",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Коррекции 6 форсунок",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "Стабильный прогретый ХХ вне регенерации, один режим для всех цилиндров Меньшие и стабильные отклонения предпочтительны. Выделяющийся цилиндр перепроверить на холодную и горячую, дальше обратка и компрессия. Код калибровки IMA/IVA и текущая коррекция — разные данные",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": []
+    },
+    {
+      "id": "scanner_14",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Наддув и барометр",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "До первого запуска при включённом зажигании, затем под нагрузкой после прогрева При заглушенном двигателе MAP близок к местному атмосферному давлению. При движении — сравнить абсолютные заданное и фактическое. Избыточное давление = MAP минус барометр. VW526 F40B/F433",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": [
+        "F40B",
+        "F433"
+      ]
+    },
+    {
+      "id": "scanner_15",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Актуатор турбины J724",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "Прогретый двигатель, лог нагрузки или штатный тест привода Фактическое положение плавно следует заданному. Сопоставить со скачками/недобором наддува. Порог по процентам не подтверждён",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": []
+    },
+    {
+      "id": "scanner_16",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Расход воздуха и EGR",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "Прогретый ХХ и стабильная частичная нагрузка, без активной регенерации Сравнивать расход с заданием и реакцию на EGR, по возможности логировать положение/поток клапана. VW526 F410 (г/с), F42C (заказ EGR в %), F42D (ошибка EGR в %)",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": [
+        "F410",
+        "F42C",
+        "F42D"
+      ]
+    },
+    {
+      "id": "scanner_17",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Вихревые заслонки",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "Лог обеих сторон в одинаковом режиме, по возможности штатный тест Сравнивать положение, реакцию на команду, повторяемость и ошибки. Универсального положения в % нет",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": []
+    },
+    {
+      "id": "scanner_18",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "DPF: перепад давления",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "При включённом зажигании и заглушенном моторе, затем прогретый ХХ и около 2500 об/мин без нагрузки. Указать состояние регенерации При остановленном моторе ожидается около нуля, с потоком давление растёт. Сопоставлять одинаковые режимы до/после обычной регенерации. Не подтверждён универсальный порог мбар для CRCA",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": []
+    },
+    {
+      "id": "scanner_19",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "DPF: сажа, зола, интервал",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "Снять обе массы сажи, золу, пробег/время с последней регенерации, статус и единицы Сажа уменьшается после регенерации, зола остаётся. Не переносить пороги аварийной регенерации с других ECU. Код IDE и лимит золы для ПО 001004 не подтверждены",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": []
+    },
+    {
+      "id": "scanner_20",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Температура выхлопа и лямбда",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "После холодной выдержки и при прогреве, отметить регенерацию и нагрузку Холодные датчики температуры сравнить с окружающей средой, затем проверить плавность реакции. F424 в проекте декодирует лямбду и напряжение O₂. Единой нормы для всех режимов нет",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": [
+        "F424"
+      ]
+    },
+    {
+      "id": "scanner_22",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Свечи накала",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "Остывший мотор, сопоставить каналы и ошибки Сравнить цепь цилиндра 3 с остальными, проверить питание и проводку. Команда и рассчитанное напряжение ЭБУ не равны прямому измерению свечи",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": []
+    },
+    {
+      "id": "scanner_23",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Педаль акселератора",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "Зажигание включено, мотор заглушен, плавный ход Оба канала должны изменяться плавно и согласованно. Их шкалы и напряжения могут различаться. VW526 F449/F44A",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": [
+        "F449",
+        "F44A"
+      ]
+    },
+    {
+      "id": "scanner_24",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Картерные газы",
+      "unit": "",
+      "kind": "observation",
+      "conditions": "Прогретый мотор, при подозрении — манометр по сервисной процедуре Числовой норматив для данного CRCA не найден. Поведение крышки горловины само по себе не даёт измерения давления",
+      "source": "Obsidian: Touareg 7P CRCA — нормы диагностики двигателя",
+      "channels": []
+    },
+    {
+      "id": "oil_pressure_idle_cjma",
+      "platform": "7P",
+      "engine": "CJMA",
+      "label": "Давление масла на холостом ходу",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 0.8,
+      "conditions": "Нормальный уровень масла, температура масла около 80 °C, измерение манометром на месте F22, устойчивый холостой ход.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 189–190"
+    },
+    {
+      "id": "oil_pressure_idle_cjgd",
+      "platform": "7P",
+      "engine": "CJGD",
+      "label": "Давление масла на холостом ходу",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 0.8,
+      "conditions": "Нормальный уровень масла, температура масла около 80 °C, измерение манометром на месте F22, устойчивый холостой ход.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 189–190"
+    },
+    {
+      "id": "oil_pressure_idle_cnrb",
+      "platform": "7P",
+      "engine": "CNRB",
+      "label": "Давление масла на холостом ходу",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 0.8,
+      "conditions": "Нормальный уровень масла, температура масла около 80 °C, измерение манометром на месте F22, устойчивый холостой ход.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 189–190"
+    },
+    {
+      "id": "oil_pressure_idle_crcd",
+      "platform": "7P",
+      "engine": "CRCD",
+      "label": "Давление масла на холостом ходу",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 0.8,
+      "conditions": "Нормальный уровень масла, температура масла около 80 °C, измерение манометром на месте F22, устойчивый холостой ход.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 189–190"
+    },
+    {
+      "id": "oil_pressure_idle_cvva",
+      "platform": "7P",
+      "engine": "CVVA",
+      "label": "Давление масла на холостом ходу",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 0.8,
+      "conditions": "Нормальный уровень масла, температура масла около 80 °C, измерение манометром на месте F22, устойчивый холостой ход.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 189–190"
+    },
+    {
+      "id": "oil_pressure_idle_cvwa",
+      "platform": "7P",
+      "engine": "CVWA",
+      "label": "Давление масла на холостом ходу",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 0.8,
+      "conditions": "Нормальный уровень масла, температура масла около 80 °C, измерение манометром на месте F22, устойчивый холостой ход.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 189–190"
+    },
+    {
+      "id": "oil_pressure_2000_cjma",
+      "platform": "7P",
+      "engine": "CJMA",
+      "label": "Давление масла при 2000 об/мин",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 1.5,
+      "conditions": "Нормальный уровень масла, температура масла около 80 °C, измерение манометром на месте F22, 2000 об/мин.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 189–190"
+    },
+    {
+      "id": "oil_pressure_2000_cjgd",
+      "platform": "7P",
+      "engine": "CJGD",
+      "label": "Давление масла при 2000 об/мин",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 1.5,
+      "conditions": "Нормальный уровень масла, температура масла около 80 °C, измерение манометром на месте F22, 2000 об/мин.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 189–190"
+    },
+    {
+      "id": "oil_pressure_2000_cnrb",
+      "platform": "7P",
+      "engine": "CNRB",
+      "label": "Давление масла при 2000 об/мин",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 1.5,
+      "conditions": "Нормальный уровень масла, температура масла около 80 °C, измерение манометром на месте F22, 2000 об/мин.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 189–190"
+    },
+    {
+      "id": "oil_pressure_2000_crcd",
+      "platform": "7P",
+      "engine": "CRCD",
+      "label": "Давление масла при 2000 об/мин",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 1.5,
+      "conditions": "Нормальный уровень масла, температура масла около 80 °C, измерение манометром на месте F22, 2000 об/мин.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 189–190"
+    },
+    {
+      "id": "oil_pressure_2000_cvva",
+      "platform": "7P",
+      "engine": "CVVA",
+      "label": "Давление масла при 2000 об/мин",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 1.5,
+      "conditions": "Нормальный уровень масла, температура масла около 80 °C, измерение манометром на месте F22, 2000 об/мин.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 189–190"
+    },
+    {
+      "id": "oil_pressure_2000_cvwa",
+      "platform": "7P",
+      "engine": "CVWA",
+      "label": "Давление масла при 2000 об/мин",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 1.5,
+      "conditions": "Нормальный уровень масла, температура масла около 80 °C, измерение манометром на месте F22, 2000 об/мин.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 189–190"
+    },
+    {
+      "id": "compression_wear_limit_cjma",
+      "platform": "7P",
+      "engine": "CJMA",
+      "label": "Компрессия, предел износа",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 21,
+      "conditions": "Температура масла около 80 °C, АКБ от 12,5 В, компрессометр через отверстие свечи, прокрутка до стабилизации показания.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99"
+    },
+    {
+      "id": "compression_wear_limit_cjgd",
+      "platform": "7P",
+      "engine": "CJGD",
+      "label": "Компрессия, предел износа",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 21,
+      "conditions": "Температура масла около 80 °C, АКБ от 12,5 В, компрессометр через отверстие свечи, прокрутка до стабилизации показания.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99"
+    },
+    {
+      "id": "compression_wear_limit_cnrb",
+      "platform": "7P",
+      "engine": "CNRB",
+      "label": "Компрессия, предел износа",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 21,
+      "conditions": "Температура масла около 80 °C, АКБ от 12,5 В, компрессометр через отверстие свечи, прокрутка до стабилизации показания.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99"
+    },
+    {
+      "id": "compression_wear_limit_crcd",
+      "platform": "7P",
+      "engine": "CRCD",
+      "label": "Компрессия, предел износа",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 21,
+      "conditions": "Температура масла около 80 °C, АКБ от 12,5 В, компрессометр через отверстие свечи, прокрутка до стабилизации показания.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99"
+    },
+    {
+      "id": "compression_wear_limit_cvva",
+      "platform": "7P",
+      "engine": "CVVA",
+      "label": "Компрессия, предел износа",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 21,
+      "conditions": "Температура масла около 80 °C, АКБ от 12,5 В, компрессометр через отверстие свечи, прокрутка до стабилизации показания.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99"
+    },
+    {
+      "id": "compression_wear_limit_cvwa",
+      "platform": "7P",
+      "engine": "CVWA",
+      "label": "Компрессия, предел износа",
+      "unit": "bar",
+      "kind": "minimum",
+      "min": 21,
+      "conditions": "Температура масла около 80 °C, АКБ от 12,5 В, компрессометр через отверстие свечи, прокрутка до стабилизации показания.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99"
+    },
+    {
+      "id": "compression_spread_cjma",
+      "platform": "7P",
+      "engine": "CJMA",
+      "label": "Разница компрессии между цилиндрами",
+      "unit": "bar",
+      "kind": "maximum",
+      "max": 5,
+      "conditions": "Все цилиндры измерены одинаково по процедуре проверки компрессии VW.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99"
+    },
+    {
+      "id": "compression_spread_cjgd",
+      "platform": "7P",
+      "engine": "CJGD",
+      "label": "Разница компрессии между цилиндрами",
+      "unit": "bar",
+      "kind": "maximum",
+      "max": 5,
+      "conditions": "Все цилиндры измерены одинаково по процедуре проверки компрессии VW.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99"
+    },
+    {
+      "id": "compression_spread_cnrb",
+      "platform": "7P",
+      "engine": "CNRB",
+      "label": "Разница компрессии между цилиндрами",
+      "unit": "bar",
+      "kind": "maximum",
+      "max": 5,
+      "conditions": "Все цилиндры измерены одинаково по процедуре проверки компрессии VW.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99"
+    },
+    {
+      "id": "compression_spread_crcd",
+      "platform": "7P",
+      "engine": "CRCD",
+      "label": "Разница компрессии между цилиндрами",
+      "unit": "bar",
+      "kind": "maximum",
+      "max": 5,
+      "conditions": "Все цилиндры измерены одинаково по процедуре проверки компрессии VW.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99"
+    },
+    {
+      "id": "compression_spread_cvva",
+      "platform": "7P",
+      "engine": "CVVA",
+      "label": "Разница компрессии между цилиндрами",
+      "unit": "bar",
+      "kind": "maximum",
+      "max": 5,
+      "conditions": "Все цилиндры измерены одинаково по процедуре проверки компрессии VW.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99"
+    },
+    {
+      "id": "compression_spread_cvwa",
+      "platform": "7P",
+      "engine": "CVWA",
+      "label": "Разница компрессии между цилиндрами",
+      "unit": "bar",
+      "kind": "maximum",
+      "max": 5,
+      "conditions": "Все цилиндры измерены одинаково по процедуре проверки компрессии VW.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99"
+    },
+    {
+      "id": "compression_new_cjma",
+      "platform": "7P",
+      "engine": "CJMA",
+      "label": "Компрессия нового двигателя",
+      "unit": "bar",
+      "kind": "range",
+      "conditions": "Температура масла около 80 °C, АКБ от 12,5 В, компрессометр через отверстие свечи, прокрутка до стабилизации показания. Только для нового двигателя.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99",
+      "min": 28,
+      "max": 33
+    },
+    {
+      "id": "compression_new_cjgd",
+      "platform": "7P",
+      "engine": "CJGD",
+      "label": "Компрессия нового двигателя",
+      "unit": "bar",
+      "kind": "range",
+      "conditions": "Температура масла около 80 °C, АКБ от 12,5 В, компрессометр через отверстие свечи, прокрутка до стабилизации показания. Только для нового двигателя.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99",
+      "min": 28,
+      "max": 33
+    },
+    {
+      "id": "compression_new_cnrb",
+      "platform": "7P",
+      "engine": "CNRB",
+      "label": "Компрессия нового двигателя",
+      "unit": "bar",
+      "kind": "range",
+      "conditions": "Температура масла около 80 °C, АКБ от 12,5 В, компрессометр через отверстие свечи, прокрутка до стабилизации показания. Только для нового двигателя.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99",
+      "min": 28,
+      "max": 33
+    },
+    {
+      "id": "compression_new_crcd",
+      "platform": "7P",
+      "engine": "CRCD",
+      "label": "Компрессия нового двигателя",
+      "unit": "bar",
+      "kind": "range",
+      "conditions": "Температура масла около 80 °C, АКБ от 12,5 В, компрессометр через отверстие свечи, прокрутка до стабилизации показания. Только для нового двигателя.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99",
+      "min": 28,
+      "max": 33
+    },
+    {
+      "id": "compression_new_cvva",
+      "platform": "7P",
+      "engine": "CVVA",
+      "label": "Компрессия нового двигателя",
+      "unit": "bar",
+      "kind": "range",
+      "conditions": "Температура масла около 80 °C, АКБ от 12,5 В, компрессометр через отверстие свечи, прокрутка до стабилизации показания. Только для нового двигателя.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99",
+      "min": 28,
+      "max": 33
+    },
+    {
+      "id": "compression_new_cvwa",
+      "platform": "7P",
+      "engine": "CVWA",
+      "label": "Компрессия нового двигателя",
+      "unit": "bar",
+      "kind": "range",
+      "conditions": "Температура масла около 80 °C, АКБ от 12,5 В, компрессометр через отверстие свечи, прокрутка до стабилизации показания. Только для нового двигателя.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 98–99",
+      "min": 28,
+      "max": 33
+    },
+    {
+      "id": "cooling_seal_cjma",
+      "platform": "7P",
+      "engine": "CJMA",
+      "label": "Опрессовка охлаждения",
+      "unit": "bar",
+      "kind": "observation",
+      "conditions": "Подать около 1,0 бар по процедуре VW и проверить, удерживается ли давление.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 198–199"
+    },
+    {
+      "id": "cooling_seal_cjgd",
+      "platform": "7P",
+      "engine": "CJGD",
+      "label": "Опрессовка охлаждения",
+      "unit": "bar",
+      "kind": "observation",
+      "conditions": "Подать около 1,0 бар по процедуре VW и проверить, удерживается ли давление.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 198–199"
+    },
+    {
+      "id": "cooling_seal_cnrb",
+      "platform": "7P",
+      "engine": "CNRB",
+      "label": "Опрессовка охлаждения",
+      "unit": "bar",
+      "kind": "observation",
+      "conditions": "Подать около 1,0 бар по процедуре VW и проверить, удерживается ли давление.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 198–199"
+    },
+    {
+      "id": "cooling_seal_crcd",
+      "platform": "7P",
+      "engine": "CRCD",
+      "label": "Опрессовка охлаждения",
+      "unit": "bar",
+      "kind": "observation",
+      "conditions": "Подать около 1,0 бар по процедуре VW и проверить, удерживается ли давление.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 198–199"
+    },
+    {
+      "id": "cooling_seal_cvva",
+      "platform": "7P",
+      "engine": "CVVA",
+      "label": "Опрессовка охлаждения",
+      "unit": "bar",
+      "kind": "observation",
+      "conditions": "Подать около 1,0 бар по процедуре VW и проверить, удерживается ли давление.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 198–199"
+    },
+    {
+      "id": "cooling_seal_cvwa",
+      "platform": "7P",
+      "engine": "CVWA",
+      "label": "Опрессовка охлаждения",
+      "unit": "bar",
+      "kind": "observation",
+      "conditions": "Подать около 1,0 бар по процедуре VW и проверить, удерживается ли давление.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 198–199"
+    },
+    {
+      "id": "coolant_cap_cjma",
+      "platform": "7P",
+      "engine": "CJMA",
+      "label": "Клапан крышки бачка",
+      "unit": "bar",
+      "kind": "range",
+      "conditions": "Давление открытия при отдельной проверке крышки.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 199",
+      "min": 1.4,
+      "max": 1.6
+    },
+    {
+      "id": "coolant_cap_cjgd",
+      "platform": "7P",
+      "engine": "CJGD",
+      "label": "Клапан крышки бачка",
+      "unit": "bar",
+      "kind": "range",
+      "conditions": "Давление открытия при отдельной проверке крышки.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 199",
+      "min": 1.4,
+      "max": 1.6
+    },
+    {
+      "id": "coolant_cap_cnrb",
+      "platform": "7P",
+      "engine": "CNRB",
+      "label": "Клапан крышки бачка",
+      "unit": "bar",
+      "kind": "range",
+      "conditions": "Давление открытия при отдельной проверке крышки.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 199",
+      "min": 1.4,
+      "max": 1.6
+    },
+    {
+      "id": "coolant_cap_crcd",
+      "platform": "7P",
+      "engine": "CRCD",
+      "label": "Клапан крышки бачка",
+      "unit": "bar",
+      "kind": "range",
+      "conditions": "Давление открытия при отдельной проверке крышки.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 199",
+      "min": 1.4,
+      "max": 1.6
+    },
+    {
+      "id": "coolant_cap_cvva",
+      "platform": "7P",
+      "engine": "CVVA",
+      "label": "Клапан крышки бачка",
+      "unit": "bar",
+      "kind": "range",
+      "conditions": "Давление открытия при отдельной проверке крышки.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 199",
+      "min": 1.4,
+      "max": 1.6
+    },
+    {
+      "id": "coolant_cap_cvwa",
+      "platform": "7P",
+      "engine": "CVWA",
+      "label": "Клапан крышки бачка",
+      "unit": "bar",
+      "kind": "range",
+      "conditions": "Давление открытия при отдельной проверке крышки.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 199",
+      "min": 1.4,
+      "max": 1.6
+    },
+    {
+      "id": "boost_test_pressure_cjma",
+      "platform": "7P",
+      "engine": "CJMA",
+      "label": "Давление при опрессовке впуска",
+      "unit": "bar",
+      "kind": "maximum",
+      "conditions": "Стендовая опрессовка. Максимальное подаваемое давление, не рабочий наддув.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 264–266",
+      "max": 0.5
+    },
+    {
+      "id": "boost_test_pressure_cjgd",
+      "platform": "7P",
+      "engine": "CJGD",
+      "label": "Давление при опрессовке впуска",
+      "unit": "bar",
+      "kind": "maximum",
+      "conditions": "Стендовая опрессовка. Максимальное подаваемое давление, не рабочий наддув.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 264–266",
+      "max": 0.5
+    },
+    {
+      "id": "boost_test_pressure_cnrb",
+      "platform": "7P",
+      "engine": "CNRB",
+      "label": "Давление при опрессовке впуска",
+      "unit": "bar",
+      "kind": "maximum",
+      "conditions": "Стендовая опрессовка. Максимальное подаваемое давление, не рабочий наддув.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 264–266",
+      "max": 0.5
+    },
+    {
+      "id": "boost_test_pressure_crcd",
+      "platform": "7P",
+      "engine": "CRCD",
+      "label": "Давление при опрессовке впуска",
+      "unit": "bar",
+      "kind": "maximum",
+      "conditions": "Стендовая опрессовка. Максимальное подаваемое давление, не рабочий наддув.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 264–266",
+      "max": 0.5
+    },
+    {
+      "id": "boost_test_pressure_cvva",
+      "platform": "7P",
+      "engine": "CVVA",
+      "label": "Давление при опрессовке впуска",
+      "unit": "bar",
+      "kind": "maximum",
+      "conditions": "Стендовая опрессовка. Максимальное подаваемое давление, не рабочий наддув.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 264–266",
+      "max": 0.5
+    },
+    {
+      "id": "boost_test_pressure_cvwa",
+      "platform": "7P",
+      "engine": "CVWA",
+      "label": "Давление при опрессовке впуска",
+      "unit": "bar",
+      "kind": "maximum",
+      "conditions": "Стендовая опрессовка. Максимальное подаваемое давление, не рабочий наддув.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 264–266",
+      "max": 0.5
+    },
+    {
+      "id": "injector_return_ratio_cjma",
+      "platform": "7P",
+      "engine": "CJMA",
+      "label": "Отношение обратки форсунки к минимальному замеру",
+      "unit": "ratio",
+      "kind": "maximum",
+      "conditions": "Все шесть форсунок в одинаковых условиях на холостом ходу. Минимальный замер больше нуля.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 281–284",
+      "max": 3
+    },
+    {
+      "id": "injector_return_ratio_cjgd",
+      "platform": "7P",
+      "engine": "CJGD",
+      "label": "Отношение обратки форсунки к минимальному замеру",
+      "unit": "ratio",
+      "kind": "maximum",
+      "conditions": "Все шесть форсунок в одинаковых условиях на холостом ходу. Минимальный замер больше нуля.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 281–284",
+      "max": 3
+    },
+    {
+      "id": "injector_return_ratio_cnrb",
+      "platform": "7P",
+      "engine": "CNRB",
+      "label": "Отношение обратки форсунки к минимальному замеру",
+      "unit": "ratio",
+      "kind": "maximum",
+      "conditions": "Все шесть форсунок в одинаковых условиях на холостом ходу. Минимальный замер больше нуля.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 281–284",
+      "max": 3
+    },
+    {
+      "id": "injector_return_ratio_crcd",
+      "platform": "7P",
+      "engine": "CRCD",
+      "label": "Отношение обратки форсунки к минимальному замеру",
+      "unit": "ratio",
+      "kind": "maximum",
+      "conditions": "Все шесть форсунок в одинаковых условиях на холостом ходу. Минимальный замер больше нуля.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 281–284",
+      "max": 3
+    },
+    {
+      "id": "injector_return_ratio_cvva",
+      "platform": "7P",
+      "engine": "CVVA",
+      "label": "Отношение обратки форсунки к минимальному замеру",
+      "unit": "ratio",
+      "kind": "maximum",
+      "conditions": "Все шесть форсунок в одинаковых условиях на холостом ходу. Минимальный замер больше нуля.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 281–284",
+      "max": 3
+    },
+    {
+      "id": "injector_return_ratio_cvwa",
+      "platform": "7P",
+      "engine": "CVWA",
+      "label": "Отношение обратки форсунки к минимальному замеру",
+      "unit": "ratio",
+      "kind": "maximum",
+      "conditions": "Все шесть форсунок в одинаковых условиях на холостом ходу. Минимальный замер больше нуля.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 281–284",
+      "max": 3
+    },
+    {
+      "id": "injector_return_cranking_cjma",
+      "platform": "7P",
+      "engine": "CJMA",
+      "label": "Обратка при прокрутке",
+      "unit": "ml",
+      "kind": "observation",
+      "conditions": "Отдельная процедура VW при незапуске. Ориентир около 0 мл.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 281–284"
+    },
+    {
+      "id": "injector_return_cranking_cjgd",
+      "platform": "7P",
+      "engine": "CJGD",
+      "label": "Обратка при прокрутке",
+      "unit": "ml",
+      "kind": "observation",
+      "conditions": "Отдельная процедура VW при незапуске. Ориентир около 0 мл.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 281–284"
+    },
+    {
+      "id": "injector_return_cranking_cnrb",
+      "platform": "7P",
+      "engine": "CNRB",
+      "label": "Обратка при прокрутке",
+      "unit": "ml",
+      "kind": "observation",
+      "conditions": "Отдельная процедура VW при незапуске. Ориентир около 0 мл.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 281–284"
+    },
+    {
+      "id": "injector_return_cranking_crcd",
+      "platform": "7P",
+      "engine": "CRCD",
+      "label": "Обратка при прокрутке",
+      "unit": "ml",
+      "kind": "observation",
+      "conditions": "Отдельная процедура VW при незапуске. Ориентир около 0 мл.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 281–284"
+    },
+    {
+      "id": "injector_return_cranking_cvva",
+      "platform": "7P",
+      "engine": "CVVA",
+      "label": "Обратка при прокрутке",
+      "unit": "ml",
+      "kind": "observation",
+      "conditions": "Отдельная процедура VW при незапуске. Ориентир около 0 мл.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 281–284"
+    },
+    {
+      "id": "injector_return_cranking_cvwa",
+      "platform": "7P",
+      "engine": "CVWA",
+      "label": "Обратка при прокрутке",
+      "unit": "ml",
+      "kind": "observation",
+      "conditions": "Отдельная процедура VW при незапуске. Ориентир около 0 мл.",
+      "source": "VW V6 TDI Gen II, 01.2019, стр. 281–284"
+    },
+    {
+      "id": "oil_fill_cgea",
+      "platform": "7P",
+      "engine": "CGEA",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "6.8 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 98–99"
+    },
+    {
+      "id": "oil_fill_cgfa",
+      "platform": "7P",
+      "engine": "CGFA",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "6.8 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 98–99"
+    },
+    {
+      "id": "oil_fill_cjta",
+      "platform": "7P",
+      "engine": "CJTA",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "6.8 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 98–99"
+    },
+    {
+      "id": "oil_fill_cyja",
+      "platform": "7P",
+      "engine": "CYJA",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "6.8 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 98–99"
+    },
+    {
+      "id": "oil_fill_cgra",
+      "platform": "7P",
+      "engine": "CGRA",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "6.7 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 98–99"
+    },
+    {
+      "id": "oil_fill_cmta",
+      "platform": "7P",
+      "engine": "CMTA",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "6.7 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 98–99"
+    },
+    {
+      "id": "oil_fill_cgna",
+      "platform": "7P",
+      "engine": "CGNA",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "8.4 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 98"
+    },
+    {
+      "id": "oil_fill_ckda",
+      "platform": "7P",
+      "engine": "CKDA",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "9.4 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 99"
+    },
+    {
+      "id": "oil_fill_casa",
+      "platform": "7P",
+      "engine": "CASA",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "7.7 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 99"
+    },
+    {
+      "id": "oil_fill_casd",
+      "platform": "7P",
+      "engine": "CASD",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "7.7 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 99"
+    },
+    {
+      "id": "oil_fill_cata",
+      "platform": "7P",
+      "engine": "CATA",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "7.7 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 99"
+    },
+    {
+      "id": "oil_fill_cjma",
+      "platform": "7P",
+      "engine": "CJMA",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "7.7 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 99"
+    },
+    {
+      "id": "oil_fill_cnrb",
+      "platform": "7P",
+      "engine": "CNRB",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "7.7 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 99"
+    },
+    {
+      "id": "oil_fill_crca",
+      "platform": "7P",
+      "engine": "CRCA",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "7.7 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 99"
+    },
+    {
+      "id": "oil_fill_crcd",
+      "platform": "7P",
+      "engine": "CRCD",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "7.7 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 99"
+    },
+    {
+      "id": "oil_fill_cvva",
+      "platform": "7P",
+      "engine": "CVVA",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "7.7 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 99"
+    },
+    {
+      "id": "oil_fill_cvwa",
+      "platform": "7P",
+      "engine": "CVWA",
+      "label": "Заправочный объём моторного масла",
+      "unit": "л",
+      "kind": "observation",
+      "conditions": "7.7 л при замене с фильтром. Итоговый уровень проверяется по штатной процедуре.",
+      "source": "VW Touareg Maintenance 02.2019, PDF стр. 99"
+    },
+    {
+      "id": "ckda_thermostat",
+      "platform": "7P",
+      "engine": "CKDA",
+      "label": "Открытие основного термостата",
+      "unit": "°C",
+      "kind": "observation",
+      "conditions": "87 °C при прогреве, уставка открытия большого контура.",
+      "source": "VW SSP 467, стр. 21"
+    },
+    {
+      "id": "ckda_rail",
+      "platform": "7P",
+      "engine": "CKDA",
+      "label": "Конструкционный максимум давления впрыска",
+      "unit": "бар",
+      "kind": "observation",
+      "conditions": "2000 бар, верхняя характеристика системы Common Rail.",
+      "source": "VW SSP 467, стр. 4"
+    },
+    {
+      "id": "cgea_oil_low",
+      "platform": "7P",
+      "engine": "CGEA",
+      "label": "Давление масла, низкая ступень",
+      "unit": "бар",
+      "kind": "observation",
+      "conditions": "1,5 ± 0,2 бар, график при температуре масла 100 °C; ступень зависит от нагрузки и оборотов.",
+      "source": "VW SSP 452, стр. 36–37"
+    },
+    {
+      "id": "cgea_oil_high",
+      "platform": "7P",
+      "engine": "CGEA",
+      "label": "Давление масла, высокая ступень",
+      "unit": "бар",
+      "kind": "observation",
+      "conditions": "3,6 ± 0,4 бар, график при температуре масла 100 °C; высокая ступень регулирования.",
+      "source": "VW SSP 452, стр. 37"
+    },
+    {
+      "id": "q7_0c8_start",
+      "platform": "7P",
+      "engine": "0C8 (Audi Q7)",
+      "label": "Начальная температура ATF для проверки уровня",
+      "unit": "°C",
+      "kind": "observation",
+      "conditions": "До 30 °C при начале проверки, автомобиль горизонтально, селектор P, двигатель на ХХ, климат выключен. Для Touareg сверить руководство по коду коробки.",
+      "source": "Audi Q7 0C8 06.2016, стр. 86–88"
+    },
+    {
+      "id": "q7_0c8_check",
+      "platform": "7P",
+      "engine": "0C8 (Audi Q7)",
+      "label": "Температура ATF при проверке уровня",
+      "unit": "°C",
+      "kind": "observation",
+      "conditions": "35–45 °C, до 50 °C для жарких стран. Оценивать вытекание по процедуре Q7 и при работающем двигателе. Для Touareg требуется сверка по коду коробки.",
+      "source": "Audi Q7 0C8 06.2016, стр. 86–88"
+    },
+    {
+      "id": "0c8_design",
+      "platform": "7P",
+      "engine": "0C8 (Touareg)",
+      "label": "Диапазон передаточных чисел",
+      "unit": "ratio",
+      "kind": "observation",
+      "conditions": "7,17–7,25 — конструктивный диапазон в зависимости от версии.",
+      "source": "VW SSP 466, стр. 5"
+    },
+    {
+      "id": "air_load",
+      "platform": "7P",
+      "engine": "Пневмоподвеска",
+      "label": "Дорожный просвет, погрузочный",
+      "unit": "мм",
+      "kind": "observation",
+      "conditions": "147 мм, ниже 5 км/ч. Проектный клиренс в данном режиме; не размер от ступицы до арки и не допуск датчика высоты.",
+      "source": "VW SSP 469, стр. 12"
+    },
+    {
+      "id": "air_highway",
+      "platform": "7P",
+      "engine": "Пневмоподвеска",
+      "label": "Дорожный просвет, скоростной",
+      "unit": "мм",
+      "kind": "observation",
+      "conditions": "172 мм, выше 140 км/ч; от 190 км/ч ещё −10 мм. Проектный клиренс в данном режиме; не размер от ступицы до арки и не допуск датчика высоты.",
+      "source": "VW SSP 469, стр. 12"
+    },
+    {
+      "id": "air_road",
+      "platform": "7P",
+      "engine": "Пневмоподвеска",
+      "label": "Дорожный просвет, дорожный",
+      "unit": "мм",
+      "kind": "observation",
+      "conditions": "197 мм, ниже 100 км/ч. Проектный клиренс в данном режиме; не размер от ступицы до арки и не допуск датчика высоты.",
+      "source": "VW SSP 469, стр. 12"
+    },
+    {
+      "id": "air_offroad",
+      "platform": "7P",
+      "engine": "Пневмоподвеска",
+      "label": "Дорожный просвет, внедорожный",
+      "unit": "мм",
+      "kind": "observation",
+      "conditions": "247 мм, ниже 40 км/ч. Проектный клиренс в данном режиме; не размер от ступицы до арки и не допуск датчика высоты.",
+      "source": "VW SSP 469, стр. 12"
+    },
+    {
+      "id": "air_extra",
+      "platform": "7P",
+      "engine": "Пневмоподвеска",
+      "label": "Дорожный просвет, X’tra",
+      "unit": "мм",
+      "kind": "observation",
+      "conditions": "до 300 мм, до 25 км/ч. Проектный клиренс в данном режиме; не размер от ступицы до арки и не допуск датчика высоты.",
+      "source": "VW SSP 469, стр. 12"
+    },
+    {
+      "id": "epb_transfer",
+      "platform": "7P",
+      "engine": "Стояночный тормоз",
+      "label": "Переход Auto Hold на EPB",
+      "unit": "с",
+      "kind": "observation",
+      "conditions": "При удержании гидравликой передача удержания на EPB самое позднее через 180 с. Может произойти раньше при скатывании.",
+      "source": "VW SSP 469, стр. 30"
+    },
+    {
+      "id": "epb_gap",
+      "platform": "7P",
+      "engine": "Стояночный тормоз",
+      "label": "Зазор барабанных колодок",
+      "unit": "мм",
+      "kind": "observation",
+      "conditions": "SSP описывает регулировку и базовую установку после снятия колодок. Числовой допуск следует брать из ELSA для конкретной версии.",
+      "source": "VW SSP 469, стр. 25–26"
+    }
+  ]
+}

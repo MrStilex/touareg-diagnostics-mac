@@ -1,0 +1,3979 @@
+{
+  "cases": [
+    {
+      "platform": "",
+      "fallback": "",
+      "succeed_at": null,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "platform": "",
+      "fallback": "",
+      "succeed_at": 0,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "",
+      "fallback": "",
+      "succeed_at": 2,
+      "redirect_at": 1,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "",
+      "fallback": "",
+      "succeed_at": 2,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "",
+      "fallback": "",
+      "succeed_at": 4,
+      "redirect_at": 3,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "",
+      "succeed_at": null,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "platform": "AU57",
+      "fallback": "",
+      "succeed_at": 0,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "",
+      "succeed_at": 2,
+      "redirect_at": 1,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "",
+      "succeed_at": 2,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "",
+      "succeed_at": 4,
+      "redirect_at": 3,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "",
+      "succeed_at": 4,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "",
+      "succeed_at": 6,
+      "redirect_at": 5,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "",
+      "succeed_at": 6,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "",
+      "succeed_at": 8,
+      "redirect_at": 7,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32",
+      "fallback": "",
+      "succeed_at": null,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": false,
+          "enumerate": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "platform": "VW32",
+      "fallback": "",
+      "succeed_at": 0,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32",
+      "fallback": "",
+      "succeed_at": 2,
+      "redirect_at": 1,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32",
+      "fallback": "",
+      "succeed_at": 2,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32",
+      "fallback": "",
+      "succeed_at": 4,
+      "redirect_at": 3,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32",
+      "fallback": "",
+      "succeed_at": 4,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32",
+      "fallback": "",
+      "succeed_at": 6,
+      "redirect_at": 5,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32",
+      "fallback": "",
+      "succeed_at": 6,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32",
+      "fallback": "",
+      "succeed_at": 8,
+      "redirect_at": 7,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32",
+      "fallback": "",
+      "succeed_at": 8,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32",
+      "fallback": "",
+      "succeed_at": 10,
+      "redirect_at": 9,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32",
+      "fallback": "",
+      "succeed_at": 10,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32",
+      "fallback": "",
+      "succeed_at": 12,
+      "redirect_at": 11,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW36",
+      "fallback": "",
+      "succeed_at": null,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": false,
+          "enumerate": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "platform": "VW36",
+      "fallback": "",
+      "succeed_at": 0,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW36",
+      "fallback": "",
+      "succeed_at": 2,
+      "redirect_at": 1,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW36",
+      "fallback": "",
+      "succeed_at": 2,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW36",
+      "fallback": "",
+      "succeed_at": 4,
+      "redirect_at": 3,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW36",
+      "fallback": "",
+      "succeed_at": 4,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW36",
+      "fallback": "",
+      "succeed_at": 6,
+      "redirect_at": 5,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW36",
+      "fallback": "",
+      "succeed_at": 6,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW36",
+      "fallback": "",
+      "succeed_at": 8,
+      "redirect_at": 7,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW36",
+      "fallback": "",
+      "succeed_at": 8,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW36",
+      "fallback": "",
+      "succeed_at": 10,
+      "redirect_at": 9,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW36",
+      "fallback": "",
+      "succeed_at": 10,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW36",
+      "fallback": "",
+      "succeed_at": 12,
+      "redirect_at": 11,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "X_VW32_Y",
+      "fallback": "",
+      "succeed_at": null,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": false,
+          "enumerate": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "platform": "X_VW32_Y",
+      "fallback": "",
+      "succeed_at": 0,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "X_VW32_Y",
+      "fallback": "",
+      "succeed_at": 2,
+      "redirect_at": 1,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "X_VW32_Y",
+      "fallback": "",
+      "succeed_at": 2,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "X_VW32_Y",
+      "fallback": "",
+      "succeed_at": 4,
+      "redirect_at": 3,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "X_VW32_Y",
+      "fallback": "",
+      "succeed_at": 4,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "X_VW32_Y",
+      "fallback": "",
+      "succeed_at": 6,
+      "redirect_at": 5,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "X_VW32_Y",
+      "fallback": "",
+      "succeed_at": 6,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "X_VW32_Y",
+      "fallback": "",
+      "succeed_at": 8,
+      "redirect_at": 7,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "X_VW32_Y",
+      "fallback": "",
+      "succeed_at": 8,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "X_VW32_Y",
+      "fallback": "",
+      "succeed_at": 10,
+      "redirect_at": 9,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "X_VW32_Y",
+      "fallback": "",
+      "succeed_at": 10,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "X_VW32_Y",
+      "fallback": "",
+      "succeed_at": 12,
+      "redirect_at": 11,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_X_VW32_Y.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_X_VW32_Y",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32VW36",
+      "fallback": "",
+      "succeed_at": null,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": false,
+          "enumerate": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "platform": "VW32VW36",
+      "fallback": "",
+      "succeed_at": 0,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32VW36",
+      "fallback": "",
+      "succeed_at": 2,
+      "redirect_at": 1,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32VW36",
+      "fallback": "",
+      "succeed_at": 2,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32VW36",
+      "fallback": "",
+      "succeed_at": 4,
+      "redirect_at": 3,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32VW36",
+      "fallback": "",
+      "succeed_at": 4,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32VW36",
+      "fallback": "",
+      "succeed_at": 6,
+      "redirect_at": 5,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32VW36",
+      "fallback": "",
+      "succeed_at": 6,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32VW36",
+      "fallback": "",
+      "succeed_at": 8,
+      "redirect_at": 7,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32VW36",
+      "fallback": "",
+      "succeed_at": 8,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32VW36",
+      "fallback": "",
+      "succeed_at": 10,
+      "redirect_at": 9,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32VW36",
+      "fallback": "",
+      "succeed_at": 10,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "VW32VW36",
+      "fallback": "",
+      "succeed_at": 12,
+      "redirect_at": 11,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW32VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW32VW36",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_VW36.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_VW36",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "AU64 *",
+      "succeed_at": null,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU64.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU64",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU64.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU64",
+          "strict": false,
+          "enumerate": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "platform": "AU57",
+      "fallback": "AU64 *",
+      "succeed_at": 0,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "AU64 *",
+      "succeed_at": 2,
+      "redirect_at": 1,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "AU64 *",
+      "succeed_at": 2,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "AU64 *",
+      "succeed_at": 4,
+      "redirect_at": 3,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "AU64 *",
+      "succeed_at": 4,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "AU64 *",
+      "succeed_at": 6,
+      "redirect_at": 5,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "AU64 *",
+      "succeed_at": 6,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "AU64 *",
+      "succeed_at": 8,
+      "redirect_at": 7,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "AU64 *",
+      "succeed_at": 8,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU64.rod",
+          "version_search": true,
+          "strict": true
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "AU64 *",
+      "succeed_at": 10,
+      "redirect_at": 9,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU64.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU64",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "AU64 *",
+      "succeed_at": 10,
+      "redirect_at": null,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU64.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU64",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU64.rod",
+          "version_search": true,
+          "strict": false
+        }
+      ],
+      "selected": true
+    },
+    {
+      "platform": "AU57",
+      "fallback": "AU64 *",
+      "succeed_at": 12,
+      "redirect_at": 11,
+      "calls": [
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU57.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU57",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU64.rod",
+          "version_search": true,
+          "strict": true
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU64",
+          "strict": true,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\EV_TEST_AU64.rod",
+          "version_search": true,
+          "strict": false
+        },
+        {
+          "kind": "redirect",
+          "key": "EV_TEST_AU64",
+          "strict": false,
+          "enumerate": false
+        },
+        {
+          "kind": "direct",
+          "path": ".\\UDS_EV\\TARGET_LITERAL.rod",
+          "version_search": false,
+          "strict": false
+        }
+      ],
+      "selected": true
+    }
+  ]
+}

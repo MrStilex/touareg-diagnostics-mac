@@ -1,0 +1,21 @@
+# Published trace by Jared Wiltshire, https://jazdw.net/tp20 (accessed 2026-09-17).
+# Reference protocol example, NOT a capture of the user's vehicle.
+# direction|CAN ID|data
+TX|200|01 c0 00 10 00 03 01
+RX|201|00 d0 00 03 40 07 01
+TX|740|a0 0f 8a ff 32 ff
+RX|300|a1 0f 8a ff 4a ff
+TX|740|10 00 02 10 89
+RX|300|b1
+RX|300|10 00 02 50 89
+TX|740|b1
+TX|740|11 00 02 21 01
+RX|300|b2
+RX|300|21 00 1a 61 01 01 00 00
+RX|300|22 27 00 00 22 00 80 1a
+RX|300|23 32 4b 25 02 7a 25 00
+RX|300|14 00 25 00 00 25 00 00
+TX|740|b5
+TX|740|a8
+# Disconnect acknowledgment below is synthetic (not included in the published trace).
+RX|300|a8

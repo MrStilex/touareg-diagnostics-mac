@@ -1,0 +1,124 @@
+{
+  "cases": [
+    {
+      "pattern": "4G0-907-468-???",
+      "formatted_part": "4G0 907 468 G",
+      "matches": true
+    },
+    {
+      "pattern": "4G0-907-468-G",
+      "formatted_part": "4G0 907 468 G",
+      "matches": true
+    },
+    {
+      "pattern": "4G0-907-468-*",
+      "formatted_part": "4G0 907 468 G",
+      "matches": false
+    },
+    {
+      "pattern": "4G0-907-468-???",
+      "formatted_part": "4G0 907 468 AB",
+      "matches": true
+    },
+    {
+      "pattern": "4G0-907-468-G",
+      "formatted_part": "4G0 907 468 AB",
+      "matches": false
+    },
+    {
+      "pattern": "4G0-907-468-*",
+      "formatted_part": "4G0 907 468 AB",
+      "matches": false
+    },
+    {
+      "pattern": "4G0-907-468-???",
+      "formatted_part": "4G0 907 468 ABC",
+      "matches": true
+    },
+    {
+      "pattern": "4G0-907-468-G",
+      "formatted_part": "4G0 907 468 ABC",
+      "matches": false
+    },
+    {
+      "pattern": "4G0-907-468-*",
+      "formatted_part": "4G0 907 468 ABC",
+      "matches": false
+    },
+    {
+      "pattern": "4G0-907-468-???",
+      "formatted_part": "4G0 907 468",
+      "matches": true
+    },
+    {
+      "pattern": "4G0-907-468-G",
+      "formatted_part": "4G0 907 468",
+      "matches": false
+    },
+    {
+      "pattern": "4G0-907-468-*",
+      "formatted_part": "4G0 907 468",
+      "matches": false
+    },
+    {
+      "pattern": "4G0-907-468-???",
+      "formatted_part": "4G0 907 468 ABCD",
+      "matches": true
+    },
+    {
+      "pattern": "4G0-907-468-G",
+      "formatted_part": "4G0 907 468 ABCD",
+      "matches": false
+    },
+    {
+      "pattern": "4G0-907-468-*",
+      "formatted_part": "4G0 907 468 ABCD",
+      "matches": false
+    },
+    {
+      "pattern": "4G0-907-468-???",
+      "formatted_part": "4G0 907 469 G",
+      "matches": false
+    },
+    {
+      "pattern": "4G0-907-468-G",
+      "formatted_part": "4G0 907 469 G",
+      "matches": false
+    },
+    {
+      "pattern": "4G0-907-468-*",
+      "formatted_part": "4G0 907 469 G",
+      "matches": false
+    },
+    {
+      "pattern": "4G0-907-311",
+      "formatted_part": "4G0 907 311 G",
+      "matches": false
+    },
+    {
+      "pattern": "4G0-907-311-G ;comment",
+      "formatted_part": "4G0 907 311 G",
+      "matches": true
+    },
+    {
+      "pattern": "4g0-907-311-g,HW",
+      "formatted_part": "4G0 907 311 G",
+      "matches": true
+    },
+    {
+      "pattern": " 4G0-907-311-G",
+      "formatted_part": "4G0 907 311 G",
+      "matches": false
+    },
+    {
+      "pattern": "4G0-907-311-???",
+      "formatted_part": "4G0 907 311 G",
+      "matches": true
+    },
+    {
+      "pattern": "4G0-907-311-G",
+      "formatted_part": "4g0 907 311 g",
+      "matches": false
+    }
+  ]
+}

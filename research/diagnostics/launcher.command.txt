@@ -1,0 +1,7 @@
+#!/bin/bash
+cd -- "$(dirname -- "$0")" || exit 1
+if [[ $(uname -m) != arm64 || ! -x ./vcds-cli ]]; then
+    printf '%s\n' 'Нужен Mac с Apple Silicon и файл vcds-cli рядом с запуском.'
+    exit 1
+fi
+exec ./vcds-cli touareg-menu

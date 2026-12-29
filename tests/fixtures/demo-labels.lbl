@@ -1,0 +1,2 @@
+; Synthetic routing fixture, not an OEM label or a vehicle profile.
+REDIRECT,demo-unavailable.clb,DEMO-PART-NUMBER

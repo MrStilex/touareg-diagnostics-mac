@@ -1,0 +1,448 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Поток измерений v1 (проект контракта)",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "type": {
+      "const": "measurement"
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "request_monotonic_ms": {
+      "type": "number",
+      "minimum": 0
+    },
+    "duration_ms": {
+      "type": "number",
+      "minimum": 0
+    },
+    "ecu": {
+      "$ref": "#/$defs/ecu"
+    },
+    "route": {
+      "$ref": "#/$defs/route"
+    },
+    "request": {
+      "$ref": "#/$defs/request"
+    },
+    "parameter": {
+      "type": "string",
+      "minLength": 1
+    },
+    "label": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "catalog": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "entry_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "decoder_verified": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "status": {
+              "const": "candidate"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "exact_version_verified": {
+              "const": false
+            }
+          },
+          "required": [
+            "status",
+            "source",
+            "exact_version_verified"
+          ]
+        }
+      },
+      "required": [
+        "entry_id",
+        "revision",
+        "decoder_verified"
+      ]
+    },
+    "origin": {
+      "enum": [
+        "vehicle",
+        "fixture",
+        "synthetic"
+      ]
+    },
+    "status": {
+      "enum": [
+        "ok",
+        "error",
+        "raw"
+      ]
+    },
+    "value": {
+      "type": [
+        "number",
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "unit": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "raw": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "request_hex": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^(?:[0-9A-F]{2})*$"
+        },
+        "response_hex": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^(?:[0-9A-F]{2})*$"
+        }
+      },
+      "required": [
+        "request_hex",
+        "response_hex"
+      ]
+    },
+    "error": {
+      "$ref": "#/$defs/error"
+    }
+  },
+  "required": [
+    "schema_version",
+    "type",
+    "session_id",
+    "sequence",
+    "timestamp",
+    "request_monotonic_ms",
+    "duration_ms",
+    "ecu",
+    "route",
+    "request",
+    "parameter",
+    "label",
+    "catalog",
+    "origin",
+    "status",
+    "value",
+    "unit",
+    "raw"
+  ],
+  "$defs": {
+    "ecu": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "part_number": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "software_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "asam_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "asam_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "part_number",
+        "software_version",
+        "asam_id",
+        "asam_version"
+      ]
+    },
+    "route": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "transport": {
+          "const": "can-isotp"
+        },
+        "can_id_bits": {
+          "enum": [
+            11,
+            29
+          ]
+        },
+        "tx_id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "rx_id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "adapter_selector": {
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "bitrate_bps": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        }
+      },
+      "required": [
+        "transport",
+        "can_id_bits",
+        "tx_id",
+        "rx_id",
+        "adapter_selector",
+        "bitrate_bps"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "can_id_bits": {
+                "const": 11
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "tx_id": {
+                "maximum": 2047
+              },
+              "rx_id": {
+                "maximum": 2047
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "can_id_bits": {
+                "const": 29
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "tx_id": {
+                "maximum": 536870911
+              },
+              "rx_id": {
+                "maximum": 536870911
+              }
+            }
+          }
+        }
+      ]
+    },
+    "request": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "protocol": {
+              "const": "obd"
+            },
+            "service": {
+              "const": "01"
+            },
+            "pid": {
+              "type": "string",
+              "pattern": "^[0-9A-F]{2}$"
+            }
+          },
+          "required": [
+            "protocol",
+            "service",
+            "pid"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "protocol": {
+              "const": "uds"
+            },
+            "service": {
+              "const": "22"
+            },
+            "did": {
+              "type": "string",
+              "pattern": "^[0-9A-F]{4}$"
+            }
+          },
+          "required": [
+            "protocol",
+            "service",
+            "did"
+          ]
+        }
+      ]
+    },
+    "error": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "unsupported",
+            "timeout",
+            "negative-response",
+            "decode-error",
+            "transport-error"
+          ]
+        },
+        "message": {
+          "type": "string"
+        },
+        "nrc": {
+          "type": "string",
+          "pattern": "^[0-9A-F]{2}$"
+        }
+      },
+      "required": [
+        "kind",
+        "message"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "ok"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "type": [
+              "number",
+              "string",
+              "boolean"
+            ]
+          },
+          "catalog": {
+            "properties": {
+              "decoder_verified": {
+                "const": true
+              }
+            }
+          }
+        },
+        "not": {
+          "required": [
+            "error"
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "error"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "error"
+        ],
+        "properties": {
+          "value": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "raw"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "type": "null"
+          },
+          "unit": {
+            "type": "null"
+          }
+        },
+        "not": {
+          "required": [
+            "error"
+          ]
+        }
+      }
+    }
+  ]
+}

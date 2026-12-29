@@ -1,0 +1,193 @@
+{
+  "cases": [
+    {
+      "lines": [
+        "UV,VW36",
+        "UV,VW37"
+      ],
+      "states": [
+        {
+          "primary": "",
+          "fallback": "VW36 *"
+        },
+        {
+          "primary": "",
+          "fallback": "VW37 *"
+        }
+      ]
+    },
+    {
+      "lines": [
+        "U,AU57",
+        "UV,AU64"
+      ],
+      "states": [
+        {
+          "primary": "AU57 *",
+          "fallback": ""
+        },
+        {
+          "primary": "AU57 *",
+          "fallback": "AU64 *"
+        }
+      ]
+    },
+    {
+      "lines": [
+        "u,au57",
+        "uv,vw36"
+      ],
+      "states": [
+        {
+          "primary": "au57 *",
+          "fallback": ""
+        },
+        {
+          "primary": "au57 *",
+          "fallback": "vw36 *"
+        }
+      ]
+    },
+    {
+      "lines": [
+        "UV,VW36",
+        "UV,ABC"
+      ],
+      "states": [
+        {
+          "primary": "",
+          "fallback": "VW36 *"
+        },
+        {
+          "primary": "",
+          "fallback": "VW36 *"
+        }
+      ]
+    },
+    {
+      "lines": [
+        "UV,"
+      ],
+      "states": [
+        {
+          "primary": "",
+          "fallback": ""
+        }
+      ]
+    },
+    {
+      "lines": [
+        "UV, VW36"
+      ],
+      "states": [
+        {
+          "primary": "",
+          "fallback": ""
+        }
+      ]
+    },
+    {
+      "lines": [
+        "UV,VW36;comment"
+      ],
+      "states": [
+        {
+          "primary": "",
+          "fallback": "VW36 *"
+        }
+      ]
+    },
+    {
+      "lines": [
+        "UV,VW36,other"
+      ],
+      "states": [
+        {
+          "primary": "",
+          "fallback": "VW36 *"
+        }
+      ]
+    },
+    {
+      "lines": [
+        "UV,VW36 suffix"
+      ],
+      "states": [
+        {
+          "primary": "",
+          "fallback": "VW36 *"
+        }
+      ]
+    },
+    {
+      "lines": [
+        "UVVW36"
+      ],
+      "states": [
+        {
+          "primary": "",
+          "fallback": ""
+        }
+      ]
+    },
+    {
+      "lines": [
+        "U,ABCDEFGHIJKLMN"
+      ],
+      "states": [
+        {
+          "primary": "ABCDEFGHIJKLMN *",
+          "fallback": ""
+        }
+      ]
+    },
+    {
+      "lines": [
+        "UV,ABCDEFGHIJKLMNOPQRST"
+      ],
+      "states": [
+        {
+          "primary": "",
+          "fallback": "ABCDEFGHIJKLMN *"
+        }
+      ]
+    },
+    {
+      "lines": [
+        "UV,VW36",
+        "UV,AU57",
+        "UV,VW36"
+      ],
+      "states": [
+        {
+          "primary": "",
+          "fallback": "VW36 *"
+        },
+        {
+          "primary": "",
+          "fallback": "AU57 *"
+        },
+        {
+          "primary": "",
+          "fallback": "VW36 *"
+        }
+      ]
+    },
+    {
+      "lines": [
+        "U,AU57",
+        "U,AU64"
+      ],
+      "states": [
+        {
+          "primary": "AU57 *",
+          "fallback": ""
+        },
+        {
+          "primary": "AU64 *",
+          "fallback": ""
+        }
+      ]
+    }
+  ]
+}

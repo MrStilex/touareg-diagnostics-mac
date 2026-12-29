@@ -1,0 +1,678 @@
+{
+  "cases": [
+    {
+      "asam": "EV_GatewUDS",
+      "version": "001025",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_GatewUDS_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_GatewUDS_001_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_GatewUDS",
+      "version": "001025",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_GatewUDS_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_GatewUDS_001_AU57.rod",
+        ".\\UDS_EV\\EV_GatewUDS_000_AU57.rod",
+        ".\\UDS_EV\\EV_GatewUDS_AU57.rod"
+      ],
+      "selected": ".\\UDS_EV\\EV_GatewUDS_AU57.rod",
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_GatewUDS",
+      "version": "001999",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_GatewUDS_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_GatewUDS_001_AU57.rod",
+        ".\\UDS_EV\\EV_GatewUDS_000_AU57.rod",
+        ".\\UDS_EV\\EV_GatewUDS_AU57.rod"
+      ],
+      "selected": ".\\UDS_EV\\EV_GatewUDS_AU57.rod",
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_ECM30TDI0114G0907311G",
+      "version": "001003",
+      "chassis": "",
+      "strict_version": false,
+      "available": [
+        "EV_ECM30TDI0114G0907311G.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_ECM30TDI0114G0907311G_001.rod",
+        ".\\UDS_EV\\EV_ECM30TDI0114G0907311G_000.rod",
+        ".\\UDS_EV\\EV_ECM30TDI0114G0907311G.rod"
+      ],
+      "selected": ".\\UDS_EV\\EV_ECM30TDI0114G0907311G.rod",
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "000000",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_001_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_000_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "000000",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_100_AU57.rod",
+        "EV_TEST_099_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_000_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "000000",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_000_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "000000",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_001_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_000_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "000000",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_100_AU57.rod",
+        "EV_TEST_099_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_000_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "000000",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_000_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_AU57.rod"
+      ],
+      "selected": ".\\UDS_EV\\EV_TEST_AU57.rod",
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "001025",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_001_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_001_AU57.rod"
+      ],
+      "selected": ".\\UDS_EV\\EV_TEST_001_AU57.rod",
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "001025",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_100_AU57.rod",
+        "EV_TEST_099_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_001_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "001025",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_001_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "001025",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_001_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_001_AU57.rod"
+      ],
+      "selected": ".\\UDS_EV\\EV_TEST_001_AU57.rod",
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "001025",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_100_AU57.rod",
+        "EV_TEST_099_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_001_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_000_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "001025",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_001_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_000_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_AU57.rod"
+      ],
+      "selected": ".\\UDS_EV\\EV_TEST_AU57.rod",
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "003123",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_001_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_003_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "003123",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_100_AU57.rod",
+        "EV_TEST_099_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_003_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "003123",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_003_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "003123",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_001_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_003_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_002_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_001_AU57.rod"
+      ],
+      "selected": ".\\UDS_EV\\EV_TEST_001_AU57.rod",
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "003123",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_100_AU57.rod",
+        "EV_TEST_099_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_003_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_002_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_001_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_000_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "003123",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_003_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_002_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_001_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_000_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_AU57.rod"
+      ],
+      "selected": ".\\UDS_EV\\EV_TEST_AU57.rod",
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "100999",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_001_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_100_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "100999",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_100_AU57.rod",
+        "EV_TEST_099_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_100_AU57.rod"
+      ],
+      "selected": ".\\UDS_EV\\EV_TEST_100_AU57.rod",
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "100999",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_100_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "100999",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_001_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_100_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "100999",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_100_AU57.rod",
+        "EV_TEST_099_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_100_AU57.rod"
+      ],
+      "selected": ".\\UDS_EV\\EV_TEST_100_AU57.rod",
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "100999",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_100_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_AU57.rod"
+      ],
+      "selected": ".\\UDS_EV\\EV_TEST_AU57.rod",
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "123456",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_001_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_123_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "123456",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_100_AU57.rod",
+        "EV_TEST_099_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_123_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "123456",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_123_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "123456",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_001_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_123_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_122_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_121_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_120_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_119_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_118_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_117_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_116_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_115_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_114_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_113_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_112_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_111_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_110_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_109_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_108_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_107_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_106_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_105_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_104_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_103_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_102_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_101_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_100_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "123456",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_100_AU57.rod",
+        "EV_TEST_099_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_123_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_122_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_121_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_120_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_119_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_118_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_117_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_116_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_115_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_114_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_113_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_112_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_111_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_110_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_109_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_108_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_107_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_106_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_105_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_104_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_103_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_102_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_101_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_100_AU57.rod"
+      ],
+      "selected": ".\\UDS_EV\\EV_TEST_100_AU57.rod",
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "123456",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_123_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_122_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_121_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_120_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_119_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_118_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_117_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_116_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_115_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_114_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_113_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_112_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_111_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_110_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_109_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_108_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_107_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_106_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_105_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_104_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_103_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_102_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_101_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_100_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_AU57.rod"
+      ],
+      "selected": ".\\UDS_EV\\EV_TEST_AU57.rod",
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "501003",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_001_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_501_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "501003",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_100_AU57.rod",
+        "EV_TEST_099_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_501_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "501003",
+      "chassis": "AU57",
+      "strict_version": true,
+      "available": [
+        "EV_TEST_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_501_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "501003",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_001_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_501_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_500_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "501003",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_100_AU57.rod",
+        "EV_TEST_099_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_501_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_500_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_AU57.rod"
+      ],
+      "selected": null,
+      "python_matches_native": true
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "501003",
+      "chassis": "AU57",
+      "strict_version": false,
+      "available": [
+        "EV_TEST_AU57.rod"
+      ],
+      "attempts": [
+        ".\\UDS_EV\\EV_TEST_501_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_500_AU57.rod",
+        ".\\UDS_EV\\EV_TEST_AU57.rod"
+      ],
+      "selected": ".\\UDS_EV\\EV_TEST_AU57.rod",
+      "python_matches_native": true
+    }
+  ]
+}

@@ -1,0 +1,688 @@
+{
+  "cases": [
+    {
+      "asam": "EV_TEST",
+      "version": "000000",
+      "platform": "AU57",
+      "strict": true,
+      "entries": [
+        [
+          "EV_TEST_AU57",
+          "TARGET_BASE"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_au57"
+      ],
+      "selected_index": 0,
+      "selected": "TARGET_BASE"
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "000000",
+      "platform": "AU57",
+      "strict": true,
+      "entries": [
+        [
+          "EV_TEST_001_AU57",
+          "TARGET_V1"
+        ],
+        [
+          "EV_TEST_002_AU57",
+          "TARGET_V2"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "000000",
+      "platform": "AU57",
+      "strict": true,
+      "entries": [
+        [
+          "EV_TEST_100_AU57",
+          "TARGET_V100"
+        ],
+        [
+          "EV_TEST_099_AU57",
+          "TARGET_V99"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "000000",
+      "platform": "AU57",
+      "strict": false,
+      "entries": [
+        [
+          "EV_TEST_AU57",
+          "TARGET_BASE"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_au57"
+      ],
+      "selected_index": 0,
+      "selected": "TARGET_BASE"
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "000000",
+      "platform": "AU57",
+      "strict": false,
+      "entries": [
+        [
+          "EV_TEST_001_AU57",
+          "TARGET_V1"
+        ],
+        [
+          "EV_TEST_002_AU57",
+          "TARGET_V2"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "000000",
+      "platform": "AU57",
+      "strict": false,
+      "entries": [
+        [
+          "EV_TEST_100_AU57",
+          "TARGET_V100"
+        ],
+        [
+          "EV_TEST_099_AU57",
+          "TARGET_V99"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "001025",
+      "platform": "AU57",
+      "strict": true,
+      "entries": [
+        [
+          "EV_TEST_AU57",
+          "TARGET_BASE"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_001_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "001025",
+      "platform": "AU57",
+      "strict": true,
+      "entries": [
+        [
+          "EV_TEST_001_AU57",
+          "TARGET_V1"
+        ],
+        [
+          "EV_TEST_002_AU57",
+          "TARGET_V2"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_001_au57"
+      ],
+      "selected_index": 0,
+      "selected": "TARGET_V1"
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "001025",
+      "platform": "AU57",
+      "strict": true,
+      "entries": [
+        [
+          "EV_TEST_100_AU57",
+          "TARGET_V100"
+        ],
+        [
+          "EV_TEST_099_AU57",
+          "TARGET_V99"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_001_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "001025",
+      "platform": "AU57",
+      "strict": false,
+      "entries": [
+        [
+          "EV_TEST_AU57",
+          "TARGET_BASE"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_001_au57",
+        "ev_test_au57"
+      ],
+      "selected_index": 0,
+      "selected": "TARGET_BASE"
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "001025",
+      "platform": "AU57",
+      "strict": false,
+      "entries": [
+        [
+          "EV_TEST_001_AU57",
+          "TARGET_V1"
+        ],
+        [
+          "EV_TEST_002_AU57",
+          "TARGET_V2"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_001_au57"
+      ],
+      "selected_index": 0,
+      "selected": "TARGET_V1"
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "001025",
+      "platform": "AU57",
+      "strict": false,
+      "entries": [
+        [
+          "EV_TEST_100_AU57",
+          "TARGET_V100"
+        ],
+        [
+          "EV_TEST_099_AU57",
+          "TARGET_V99"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_001_au57",
+        "ev_test_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "003123",
+      "platform": "AU57",
+      "strict": true,
+      "entries": [
+        [
+          "EV_TEST_AU57",
+          "TARGET_BASE"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_003_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "003123",
+      "platform": "AU57",
+      "strict": true,
+      "entries": [
+        [
+          "EV_TEST_001_AU57",
+          "TARGET_V1"
+        ],
+        [
+          "EV_TEST_002_AU57",
+          "TARGET_V2"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_003_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "003123",
+      "platform": "AU57",
+      "strict": true,
+      "entries": [
+        [
+          "EV_TEST_100_AU57",
+          "TARGET_V100"
+        ],
+        [
+          "EV_TEST_099_AU57",
+          "TARGET_V99"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_003_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "003123",
+      "platform": "AU57",
+      "strict": false,
+      "entries": [
+        [
+          "EV_TEST_AU57",
+          "TARGET_BASE"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_003_au57",
+        "ev_test_002_au57",
+        "ev_test_001_au57",
+        "ev_test_au57"
+      ],
+      "selected_index": 0,
+      "selected": "TARGET_BASE"
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "003123",
+      "platform": "AU57",
+      "strict": false,
+      "entries": [
+        [
+          "EV_TEST_001_AU57",
+          "TARGET_V1"
+        ],
+        [
+          "EV_TEST_002_AU57",
+          "TARGET_V2"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_003_au57",
+        "ev_test_002_au57"
+      ],
+      "selected_index": 1,
+      "selected": "TARGET_V2"
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "003123",
+      "platform": "AU57",
+      "strict": false,
+      "entries": [
+        [
+          "EV_TEST_100_AU57",
+          "TARGET_V100"
+        ],
+        [
+          "EV_TEST_099_AU57",
+          "TARGET_V99"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_003_au57",
+        "ev_test_002_au57",
+        "ev_test_001_au57",
+        "ev_test_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "100999",
+      "platform": "AU57",
+      "strict": true,
+      "entries": [
+        [
+          "EV_TEST_AU57",
+          "TARGET_BASE"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_au57"
+      ],
+      "selected_index": 0,
+      "selected": "TARGET_BASE"
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "100999",
+      "platform": "AU57",
+      "strict": true,
+      "entries": [
+        [
+          "EV_TEST_001_AU57",
+          "TARGET_V1"
+        ],
+        [
+          "EV_TEST_002_AU57",
+          "TARGET_V2"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "100999",
+      "platform": "AU57",
+      "strict": true,
+      "entries": [
+        [
+          "EV_TEST_100_AU57",
+          "TARGET_V100"
+        ],
+        [
+          "EV_TEST_099_AU57",
+          "TARGET_V99"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "100999",
+      "platform": "AU57",
+      "strict": false,
+      "entries": [
+        [
+          "EV_TEST_AU57",
+          "TARGET_BASE"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_au57"
+      ],
+      "selected_index": 0,
+      "selected": "TARGET_BASE"
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "100999",
+      "platform": "AU57",
+      "strict": false,
+      "entries": [
+        [
+          "EV_TEST_001_AU57",
+          "TARGET_V1"
+        ],
+        [
+          "EV_TEST_002_AU57",
+          "TARGET_V2"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "100999",
+      "platform": "AU57",
+      "strict": false,
+      "entries": [
+        [
+          "EV_TEST_100_AU57",
+          "TARGET_V100"
+        ],
+        [
+          "EV_TEST_099_AU57",
+          "TARGET_V99"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "123456",
+      "platform": "AU57",
+      "strict": true,
+      "entries": [
+        [
+          "EV_TEST_AU57",
+          "TARGET_BASE"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_123_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "123456",
+      "platform": "AU57",
+      "strict": true,
+      "entries": [
+        [
+          "EV_TEST_001_AU57",
+          "TARGET_V1"
+        ],
+        [
+          "EV_TEST_002_AU57",
+          "TARGET_V2"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_123_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "123456",
+      "platform": "AU57",
+      "strict": true,
+      "entries": [
+        [
+          "EV_TEST_100_AU57",
+          "TARGET_V100"
+        ],
+        [
+          "EV_TEST_099_AU57",
+          "TARGET_V99"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_123_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "123456",
+      "platform": "AU57",
+      "strict": false,
+      "entries": [
+        [
+          "EV_TEST_AU57",
+          "TARGET_BASE"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_123_au57",
+        "ev_test_122_au57",
+        "ev_test_121_au57",
+        "ev_test_120_au57",
+        "ev_test_119_au57",
+        "ev_test_118_au57",
+        "ev_test_117_au57",
+        "ev_test_116_au57",
+        "ev_test_115_au57",
+        "ev_test_114_au57",
+        "ev_test_113_au57",
+        "ev_test_112_au57",
+        "ev_test_111_au57",
+        "ev_test_110_au57",
+        "ev_test_109_au57",
+        "ev_test_108_au57",
+        "ev_test_107_au57",
+        "ev_test_106_au57",
+        "ev_test_105_au57",
+        "ev_test_104_au57",
+        "ev_test_103_au57",
+        "ev_test_102_au57",
+        "ev_test_101_au57",
+        "ev_test_au57"
+      ],
+      "selected_index": 0,
+      "selected": "TARGET_BASE"
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "123456",
+      "platform": "AU57",
+      "strict": false,
+      "entries": [
+        [
+          "EV_TEST_001_AU57",
+          "TARGET_V1"
+        ],
+        [
+          "EV_TEST_002_AU57",
+          "TARGET_V2"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_123_au57",
+        "ev_test_122_au57",
+        "ev_test_121_au57",
+        "ev_test_120_au57",
+        "ev_test_119_au57",
+        "ev_test_118_au57",
+        "ev_test_117_au57",
+        "ev_test_116_au57",
+        "ev_test_115_au57",
+        "ev_test_114_au57",
+        "ev_test_113_au57",
+        "ev_test_112_au57",
+        "ev_test_111_au57",
+        "ev_test_110_au57",
+        "ev_test_109_au57",
+        "ev_test_108_au57",
+        "ev_test_107_au57",
+        "ev_test_106_au57",
+        "ev_test_105_au57",
+        "ev_test_104_au57",
+        "ev_test_103_au57",
+        "ev_test_102_au57",
+        "ev_test_101_au57",
+        "ev_test_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_TEST",
+      "version": "123456",
+      "platform": "AU57",
+      "strict": false,
+      "entries": [
+        [
+          "EV_TEST_100_AU57",
+          "TARGET_V100"
+        ],
+        [
+          "EV_TEST_099_AU57",
+          "TARGET_V99"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_test_123_au57",
+        "ev_test_122_au57",
+        "ev_test_121_au57",
+        "ev_test_120_au57",
+        "ev_test_119_au57",
+        "ev_test_118_au57",
+        "ev_test_117_au57",
+        "ev_test_116_au57",
+        "ev_test_115_au57",
+        "ev_test_114_au57",
+        "ev_test_113_au57",
+        "ev_test_112_au57",
+        "ev_test_111_au57",
+        "ev_test_110_au57",
+        "ev_test_109_au57",
+        "ev_test_108_au57",
+        "ev_test_107_au57",
+        "ev_test_106_au57",
+        "ev_test_105_au57",
+        "ev_test_104_au57",
+        "ev_test_103_au57",
+        "ev_test_102_au57",
+        "ev_test_101_au57",
+        "ev_test_au57"
+      ],
+      "selected": null
+    },
+    {
+      "asam": "EV_GatewUDS",
+      "version": "001025",
+      "platform": "AU64",
+      "strict": false,
+      "entries": [
+        [
+          "EV_GatewUDS_AU64",
+          "EV_GatewUDS_AU57"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_gatewuds_001_au64",
+        "ev_gatewuds_au64"
+      ],
+      "selected_index": 0,
+      "selected": "EV_GatewUDS_AU57"
+    },
+    {
+      "asam": "EV_ECM30TDI4G0907311G",
+      "version": "001003",
+      "platform": "",
+      "strict": false,
+      "entries": [
+        [
+          "EV_ECM30TDI4G0907311G",
+          "EV_ECM30TDI0114G0907311G"
+        ]
+      ],
+      "lookup_attempts": [
+        "ev_ecm30tdi4g0907311g_001",
+        "ev_ecm30tdi4g0907311g"
+      ],
+      "selected_index": 0,
+      "selected": "EV_ECM30TDI0114G0907311G"
+    }
+  ]
+}

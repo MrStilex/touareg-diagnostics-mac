@@ -1,0 +1,17 @@
+#!/bin/sh
+set -eu
+script_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+binary="$script_dir/vcds-cli"
+if [ ! -x "$binary" ]; then
+    binary="$script_dir/../target/release/vcds-cli"
+fi
+if [ ! -x "$binary" ]; then
+    echo "Не найден vcds-cli рядом со скриптом или в сборке проекта." >&2
+    exit 1
+fi
+output=${1:?Usage: record-crca-cold-start.sh OUTPUT.jsonl}
+shift
+set -C
+exec "$binary" monitor --ecu engine --source uds --no-database --read-identity \
+    --values uds:F40C,uds:F442,uds:F405,uds:F423 \
+    --interval-ms 200 --timeout-ms 350 --count 175 "$@" > "$output"

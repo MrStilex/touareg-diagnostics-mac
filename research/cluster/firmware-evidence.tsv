@@ -1,0 +1,12 @@
+MMI3GNavigation file offset	marker
+0x86a7c4	CGMapLayerManagerImpl::requestCommitKombiUpdate:
+0x86af80	gf_draw_blit2(gfContext, *workingSurface, gfSurface, 0, 0, xSize - 1, ySize - 1, xOffset, yOffset)
+0x7b11bc	requestCommitSurface
+0x7b25f8	/mnt/nav/combi/styles/01/index.txt
+0x7b1b34	sends MU precompressed pic to kombi
+0x7b025c	sendLastPicture sending fullframe
+0x7b0280	sendLastPicture sending overlay
+0x7b1838	Sets the most-packetsize
+0x7b1164	segmentateBuffer
+0x7b02d8	fblock 0xD7, FID 0x300 error
+0x7b0374	fblock 0xD7, FID 0x301 error
